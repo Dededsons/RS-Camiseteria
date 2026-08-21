@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | RS Camiseteria</title>
+    <meta name="description" content="Conheça nossos produtos: Camisetas personalizadas, lisas no atacado, canecas e cartões de visita. Faça seu orçamento direto pelo WhatsApp.">
+    <meta name="theme-color" content="#050505">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Global -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BACKGROUND ANIMADO GLOBAL -->
+    <div class="global-bg">
+        <div class="bg-orb-1"></div>
+        <div class="bg-orb-2"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">RS<span class="highlight">.</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="produtos.html" class="nav-link active">Produtos</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openWhatsApp()">Fale Conosco</button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- CABEÇALHO INTERNO -->
+        <section class="page-header" style="padding: 150px 0 60px; text-align: center;">
+            <div class="container reveal-scale">
+                <h1 class="page-title">Nossos <span class="highlight">Produtos</span></h1>
+                <p class="page-subtitle" style="max-width: 600px; margin: 0 auto; color: var(--text-muted);">
+                    Escolha as opções abaixo e clique para solicitar o seu orçamento diretamente pelo nosso WhatsApp.
+                </p>
+            </div>
+        </section>
+
+        <!-- GRID DE PRODUTOS DIRETOS -->
+        <section class="products-list" style="padding-bottom: 100px;">
+            <div class="container">
+                <div class="product-cards-grid">
+                    
+                    <!-- Produto 1: Cartões de Visita -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Cartões]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Cartões de Visita</h3>
+                            <ul class="prod-features">
+                                <li>✓ 1000 unidades</li>
+                                <li>✓ Arte profissional</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 119,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Cartões de visita (1000 unidades - A partir de R$ 119,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 2: Camiseta Branca Personalizada -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Camiseta Branca]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Camisetas Brancas (Personalizadas)</h3>
+                            <ul class="prod-features">
+                                <li>✓ Malha 100% PP de alta qualidade</li>
+                                <li>✓ Produzimos qualquer quantidade</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 29,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Camisetas Brancas Personalizadas (A partir de R$ 29,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 3: Camiseta Cores Claras -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Camiseta Cores Claras]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Camisetas Cores Claras</h3>
+                            <ul class="prod-features">
+                                <li>✓ Malha 100% PP de alta qualidade</li>
+                                <li>✓ Pedido mínimo: 5 peças</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 34,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Camisetas Cores Claras (A partir de R$ 34,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 4: Camiseta Cores Escuras -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Camiseta Cores Escuras]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Camisetas Cores Escuras</h3>
+                            <ul class="prod-features">
+                                <li>✓ Malha 100% PP de alta qualidade</li>
+                                <li>✓ Impressão vibrante</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 34,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Camisetas Cores Escuras (A partir de R$ 34,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 5: Canecas -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Caneca]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Canecas de Porcelana</h3>
+                            <ul class="prod-features">
+                                <li>✓ Totalmente personalizadas</li>
+                                <li>✓ Brilho e alta durabilidade</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 29,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Canecas de Porcelana Personalizadas (A partir de R$ 29,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 6: Camiseta Branca Atacado -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Atacado Branca]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Camisetas Brancas (Atacado Lisas)</h3>
+                            <ul class="prod-features">
+                                <li>✓ Malha 100% PP de alta qualidade</li>
+                                <li>✓ Ideal para revenda ou estamparias</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 17,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Camisetas Brancas no Atacado - Lisas (A partir de R$ 17,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Produto 7: Camiseta Colorida Atacado -->
+                    <div class="prod-card reveal">
+                        <div class="prod-card-img" style="background: linear-gradient(135deg, #2a2a3a, #1a1a24);">
+                            <span style="color: rgba(255,255,255,0.2);">[Img Atacado Colorida]</span>
+                        </div>
+                        <div class="prod-card-body">
+                            <h3>Camisetas Coloridas (Atacado Lisas)</h3>
+                            <ul class="prod-features">
+                                <li>✓ Malha 100% PP de alta qualidade</li>
+                                <li>✓ Diversas opções de cores</li>
+                            </ul>
+                            <div class="prod-price">
+                                <span>A partir de</span>
+                                <strong>R$ 24,99</strong>
+                            </div>
+                            <button class="btn btn-whatsapp-full" onclick="openWhatsApp('Olá! Gostaria de fazer um orçamento para: Camisetas Coloridas no Atacado - Lisas (A partir de R$ 24,99)')">
+                                Orçar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo mb-2">
+                    <span class="logo-text">RS<span class="highlight">.</span></span>
+                </a>
+                <p>Referência em personalização e comunicação visual. Qualidade, criatividade e compromisso com você.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul>
+                    <li>📞 (61) 98624-9727</li>
+                    <li>✉️ contato@rscamiseteria.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container bottom-content">
+                <p>© 2026 RS Camiseteria e Comunicação Visual. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ♥</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Global -->
+    <script src="script.js"></script>
+</body>
+</html>
